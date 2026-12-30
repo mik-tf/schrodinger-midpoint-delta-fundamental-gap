@@ -1,0 +1,11 @@
+⚠ [18250/18254] Replayed MidpointDeltaGap.Core
+warning: MidpointDeltaGap/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran MidpointDeltaGap.Core:irArts
+warning: MidpointDeltaGap/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18254 jobs).
+'MidpointDeltaGap.reflected_ratio_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap.single_crossing_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap.midpoint_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap.affine_gap_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap.convex_chord_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker MidpointDeltaGap.Core exit=0

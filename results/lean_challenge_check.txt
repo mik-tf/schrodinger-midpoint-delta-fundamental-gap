@@ -1,0 +1,6 @@
+'MidpointDeltaGap._challenge_match_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap._challenge_match_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap._challenge_match_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap._challenge_match_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointDeltaGap._challenge_match_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+bf9ccfe94591a3fa1406c0602b5d46b7d31dc3cf47f5e615348593c5e60ced48  lean/Challenge.lean

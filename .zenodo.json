@@ -1,0 +1,32 @@
+{
+  "title": "The Sharp Fundamental Gap for One-Dimensional Schrödinger Operators with Repulsive Midpoint Point Interaction, Convex Potentials, and Dirichlet or Neumann Boundary Conditions",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/schrodinger-midpoint-delta-fundamental-gap",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let H(V, c) = -d^2/dx^2 + c delta(x) + V(x) on [-1, 1] with repulsive midpoint point interaction c &gt;= 0, either Dirichlet or Neumann boundary conditions, and continuous convex potential V. We prove that the fundamental gap G(V, c) = lambda_2(V, c) - lambda_1(V, c) satisfies G(V, c) &gt;= G(0, c), with equality if and only if V is constant on [-1, 1]. Because the ground state has an upward derivative cusp of size c u(0) &gt; 0 at x = 0 whenever c &gt; 0, log-concavity fails globally. We bypass log-concavity via a three-step argument: (1) reflected Wronskian comparison showing the tilted affine ground state has strictly smaller midpoint value than the free ground state, u(0) &lt; p(0); (2) Hellmann-Feynman differentiation and integration in the barrier strength c, anchored at c = 0 on the regular theorem of Lavine and of Andrews, Clutterbuck, and Hauer; and (3) compact two-moment convex chord descent reducing continuous convex potentials to affine tilts. We also show by exact rational brackets that this monotonicity reverses in the attractive regime c &lt; 0. Five core analytical theorems of the proof are formalized in Lean 4 without sorry or custom axioms, accompanied by a 45-digit Python verification suite and a zero-libm C99 certifier.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "fundamental gap",
+    "Schrodinger operator",
+    "point interaction",
+    "delta potential",
+    "convex potential",
+    "Dirichlet boundary conditions",
+    "Neumann boundary conditions"
+  ],
+  "language": "eng"
+}

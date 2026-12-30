@@ -1,0 +1,32 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: The Sharp Fundamental Gap for One-Dimensional Schrodinger Operators with Repulsive Midpoint Point Interaction, Convex Potentials, and Dirichlet or Neumann Boundary Conditions
+Date: 2026-12-29
+Status: PASS
+
+1. Theorem 1 (Sharp repulsive fundamental gap) & Corollary 1 (Arbitrary intervals):
+   - Boundary c = 0 (no midpoint point interaction): reduces to the regular 1D Dirichlet/Neumann theorem of Lavine (1994) and Andrews-Clutterbuck-Hauer (2020); eq. (2) reduces to u'(0+) = u'(0-), and Prop. 1 gives k_1 = pi/2 (Dirichlet, g(0,0) = 3 pi^2 / 4) and k_1 = 0 (Neumann, g(0,0) = pi^2 / 4).
+   - Limit c -> infinity: Dirichlet ground state converges to decoupled half-intervals [-1, 0] and [0, 1] with k_1 -> pi, lambda_1(0, c) -> pi^2, g(0, c) -> 0; Neumann ground state gives k_1 -> pi/2, lambda_1(0, c) -> pi^2/4, g(0, c) -> 0. Both limits remain consistent with G(V, c) >= G(0, c).
+   - Constant potential V(x) = q_0: shifts both lambda_1 and lambda_2 by q_0, leaving G(q_0, c) = G(0, c) identically; equality characterization "V is constant on [-1, 1]" holds.
+   - Non-smooth continuous convex potentials (e.g. |x - x_0|, (x - x_0)_+): Lipschitz and continuous convex potentials are covered directly by uniform piecewise-linear convex approximation via |G(V_1, c) - G(V_2, c)| <= 2 ||V_1 - V_2||_inf; no C^2 smoothness of V is assumed.
+   - Boundary D = b_0 - a_0 > 0 in Corollary 1: degenerate interval D = 0 is excluded explicitly by D > 0; affine rescaling preserves convexity and sign of c_tilde = (D/2) c >= 0.
+
+2. Lemma 1 (Simplicity, positivity, single node) & Lemma 2 (Hellmann-Feynman):
+   - Point evaluation form-boundedness: |u(0)|^2 <= eps ||u'||^2 + C_eps ||u||^2 holds for all eps > 0 on H^1(-1, 1) and H_0^1(-1, 1); KLMN applies for all c in R and V in C([-1, 1]).
+   - Boundary c = 0 in Lemma 2: holomorphic type-(B) perturbation holds on an open complex neighborhood of c_0 = 0 (as well as c_0 > 0), so right-hand derivative at c = 0 matches u_j(0)^2.
+   - Second mode node z_0 = 0 (e.g. symmetric potentials V(-x) = V(x)): if z_0 = 0, jump condition u_2'(0+) - u_2'(0-) = c u_2(0) = 0 keeps u_2 C^1 at x = 0 and forces u_2'(0) != 0 (otherwise u_2 = 0 identically), so u_2 still changes sign strictly across z_0 = 0.
+
+3. Step 1 (Lemmas 3-5, Proposition 2):
+   - Endpoint x = 1 in Dirichlet case: p(1) = 0 and s(1) = 0, so s/p is evaluated on the half-open interval [0, 1) (avoiding division by zero at x = 1), while continuous extensions of s and p on [0, 1] yield s(0) p(x) <= p(0) s(x) up to x = 1 by passing to the limit x -> 1^-.
+   - Reflected Wronskian W(1) = 0 and flux Z(0+) = Z(1) = 0: verified in both Dirichlet (u(+-1) = p(+-1) = 0) and Neumann (u'(+-1) = p'(+-1) = 0) cases.
+   - Lean 4 boundary matching: reflected_ratio_order uses Set.Ico 0 1 (with C^1 tangent extension of folded half-profiles at x = 0 in prose); single_crossing_flux uses Set.Ioo 0 1 and Set.Icc 0 1 (proving the weak core Z >= 0, while prose proves Z > 0 on (0, 1)); midpoint_trace_le assumes ContinuousOn on Set.Icc 0 1 and p > 0 on Set.Ico 0 1 (proving the weak core s(0) <= p(0), while prose upgrades strict integral deficit to s(0) < p(0)).
+
+4. Step 2 (Lemma 6, Proposition 3):
+   - Boundary a = 0: excluded in Proposition 3 (a != 0); reflection symmetry g(-a, c) = g(a, c) covers a < 0 without sign ambiguity.
+   - Boundary c = 0 in affine_gap_compare: hc : 0 <= c covers c = 0 trivially (g_0(0) <= g_a(0)).
+
+5. Step 3 (Lemmas 7-8, Equality case):
+   - Missing outer interval in f = u_2^2 - u_1^2: if |u_2/u_1| <= 1 near x = -1 or x = 1, setting x_1 = -1 or x_2 = 1 handles empty outer intervals uniformly without special cases; since z_0 in (-1, 1) has f(z_0) = -u_1(z_0)^2 < 0 and int_{-1}^1 f = 0, at least one outer region is nonempty so x_1 < x_2 strictly.
+   - Equality case V_s = (1-s)V + s(m_0 x + q_0): convex for all s in [0, 1] without Lipschitz hypothesis on V; continuity of V and f != 0 outside {x_1, x_2} forces V = m_0 x + q_0 everywhere, and Proposition 3 forces m_0 = 0.
+
+6. Attractive remark (c = -gamma < 0):
+   - Rational counterexamples at a = 0.01 explicitly verify g(0.01, -gamma) - g(0, -gamma) < 0 at gamma = 2.28675 (D) and gamma = 2.87066 (N), strictly separating c < 0 outside Theorem 1, with Cauchy Taylor-tail bounds (< 10^-52) and min-max mode isolation.

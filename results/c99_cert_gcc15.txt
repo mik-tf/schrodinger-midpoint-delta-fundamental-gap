@@ -1,0 +1,23 @@
+[C99 Free Eigenvalue Brackets (zero-libm Taylor, width <= 1e-11)]
+  Dirichlet c= 0.5: k1 in [1.715507152689, 1.715507152697], gap>=6.926639609, p(0)^2=0.904007563
+  Dirichlet c= 2.0: k1 in [2.028757838109, 2.028757838117], gap>=5.753746034, p(0)^2=0.672981309
+  Dirichlet c=10.0: k1 in [2.653662399553, 2.653662399561], gap>=2.827680269, p(0)^2=0.190106867
+  Dirichlet c=50.0: k1 in [3.021323000277, 3.021323000285], gap>=0.741211728, p(0)^2=0.013849187
+  Neumann   c= 0.5: k1 in [0.480094436953, 0.480094436961], gap>=2.236910431, p(0)^2=0.424483664
+  Neumann   c= 2.0: k1 in [0.860333589017, 0.860333589025], gap>=1.727227215, p(0)^2=0.270119312
+  Neumann   c=10.0: k1 in [1.313837716488, 1.313837716495], gap>=0.741231554, p(0)^2=0.054408382
+  Neumann   c=50.0: k1 in [1.510451617059, 1.510451617067], gap>=0.185937012, p(0)^2=0.003497668
+
+[C99 Step 1 Trace Comparison (zero-libm Taylor ODE)]
+  Dirichlet a= 2.0 c= 1.5: minW=6.284e-05>0, minZ=5.865e-06>0, u(0)=0.85002499 < p(0)=0.86103668
+  Dirichlet a= 8.0 c= 4.0: minW=1.546e-04>0, minZ=9.674e-05>0, u(0)=0.54753466 < p(0)=0.68275482
+  Neumann   a= 2.0 c= 1.5: minW=3.170e-02>0, minZ=4.101e-03>0, u(0)=0.46931324 < p(0)=0.55850239
+  Neumann   a= 8.0 c= 4.0: minW=1.269e-02>0, minZ=1.021e-02>0, u(0)=0.20171188 < p(0)=0.40245633
+C99 CERT PASS (FMA=0, zero-libm)
+
+Parity & Hygiene Receipt:
+Compiler: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+FMA=0 (objdump FMA instruction count: 0)
+-O0 == -O2 == UBSan+ASan byte-identical SHA-256: 690e1ddfbf22c1fc42b2fc3fb8d78dc1d1a08cdc89f9bc369e70ef2b23c5b3f7
+Sabotage controls: unsabotaged control PASS (rc=0); mutants 1, 2, 3 FAIL (rc!=0)
