@@ -2,7 +2,7 @@
 title: "Why a midpoint barrier keeps the flat string's gap smallest for convex potentials with clamped or free ends: an introduction to fundamental gaps with a point interaction"
 description: "A plain-language introduction to the paper: placing a repulsive point barrier at the center of a vibrating string creates an upward kink in the lowest tone, breaking the usual log-concavity argument, yet any convex external potential still widens the gap between the first two tones."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Fundamental gaps with a point barrier"
 
 **Keywords.** fundamental gap; vibrating string; point interaction; delta barrier; convex potential; Dirichlet and Neumann boundary conditions.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822266](https://doi.org/10.5281/zenodo.25822266). This text is licensed under CC BY 4.0.*
 
 # The two lowest tones of a string {#sec.tones}
 

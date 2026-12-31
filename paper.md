@@ -2,7 +2,7 @@
 title: "The Sharp Fundamental Gap for One-Dimensional Schrödinger Operators with Repulsive Midpoint Point Interaction, Convex Potentials, and Dirichlet or Neumann Boundary Conditions"
 description: "For a one-dimensional Schrödinger operator on [-1, 1] with repulsive midpoint Dirac interaction +c delta(x) (c >= 0), Dirichlet or Neumann boundary conditions, and continuous convex potential V, the fundamental gap satisfies G(V, c) >= G(0, c), with equality if and only if V is constant."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 35P15, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822266](https://doi.org/10.5281/zenodo.25822266). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}{Proposition}
@@ -483,7 +483,7 @@ The proof shows why: folding the tilted ground state across the midpoint convert
 
 This archive contains the Lean 4 project in `lean/` (formalization `MidpointDeltaGap.Core`, statement file `lean/Challenge.lean`, and theorems `reflected_ratio_order`, `single_crossing_flux`, `midpoint_trace_le`, `affine_gap_compare`, and `convex_chord_descent`, verified with `leanchecker`), the 45-digit `mpmath`/`numpy` Python verification suite (`code/verify_delta_gap.py`, including `verify_attractive_counterexample`) and figure script (`code/make_figures.py`), the zero-libm C99 certifier (`code/cert_delta_gap.c` and `code/verify_c99.sh`, built with `-std=c99`, `-Wall`, `-Wextra`, `-Werror`, `-ffp-contract=off`, `-mno-fma`, and `-fno-builtin`, and verified byte-identical across `-O0`, `-O2`, and `UBSan+ASan` on GCC 13.3 and GCC 15.2 with `FMA=0` and three rejected sabotage mutants), archived verification outputs in `results/`, figures in `figures/`, and a companion introduction in `intro/`. Run `make check` (or `make -B check`) for the 45-digit Python verifier, `make c99` for the C99 certifier, `make figures` to redraw the figures, and `make lean` to build and verify the Lean project.
 
-The code and data are archived at https://github.com/mik-tf/schrodinger-midpoint-delta-fundamental-gap; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/schrodinger-midpoint-delta-fundamental-gap (DOI: 10.5281/zenodo.25822266).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

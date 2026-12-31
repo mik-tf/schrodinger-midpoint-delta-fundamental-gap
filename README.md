@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822266](https://doi.org/10.5281/zenodo.25822266))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822266.svg)](https://doi.org/10.5281/zenodo.25822266)
 
 Consider the one-dimensional Schrödinger operator `H(V, c) = -d^2/dx^2 + c delta(x) + V(x)` on `[-1, 1]` with repulsive midpoint point interaction `c >= 0`, either Dirichlet (`u(+-1) = 0`) or Neumann (`u'(+-1) = 0`) boundary conditions, and continuous convex potential `V`. We prove that the fundamental gap `G(V, c) = lambda_2(V, c) - lambda_1(V, c)` satisfies `G(V, c) >= G(0, c)`, with equality if and only if `V` is constant on `[-1, 1]`.
 
@@ -39,7 +41,7 @@ The Lean 4 project builds without `sorry` and without custom axioms, proving the
 
 ## Cite as
 
-Michaël Perreault, *The Sharp Fundamental Gap for One-Dimensional Schrödinger Operators with Repulsive Midpoint Point Interaction, Convex Potentials, and Dirichlet or Neumann Boundary Conditions*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *The Sharp Fundamental Gap for One-Dimensional Schrödinger Operators with Repulsive Midpoint Point Interaction, Convex Potentials, and Dirichlet or Neumann Boundary Conditions*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
